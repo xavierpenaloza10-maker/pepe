@@ -1,0 +1,24 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+//Xavier Peñaloza
+
+int main(int argc, char** argv){
+
+    int a,b;
+    int *p1, *p2=malloc(sizeof(int));   
+
+    a=10;
+
+    p1=&b;
+
+    *p1=20;
+
+    *p2= a+b;
+
+    printf("%d", *p2);
+
+    free(p2);
+
+    return 0;
+}
